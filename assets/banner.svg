@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="The Well">
+<defs><linearGradient id="banner-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151b2c"/><stop offset="1" stop-color="#0b0f17"/></linearGradient><linearGradient id="banner-fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b0f17"/><stop offset="1" stop-color="#0b0f17" stop-opacity="0"/></linearGradient></defs>
+<rect width="1280" height="400" fill="url(#banner-bg)"/>
+<svg x="672" y="0" width="608" height="400" viewBox="0 0 340 230" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="tw-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#123a63"/><stop offset=".6" stop-color="#17608c"/><stop offset="1" stop-color="#0a223d"/></linearGradient>
+<linearGradient id="tw-steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6eef6"/><stop offset=".25" stop-color="#9db2c6"/><stop offset="1" stop-color="#4d657c"/></linearGradient>
+<linearGradient id="tw-ice" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8fbff"/><stop offset="1" stop-color="#67c7e8"/></linearGradient>
+<radialGradient id="tw-glow"><stop offset="0" stop-color="#9be7ff" stop-opacity=".75"/><stop offset="1" stop-color="#9be7ff" stop-opacity="0"/></radialGradient>
+<g id="tw-t"><path d="M-26 0h52v66l-7 6-6-6-7 6-6-6-7 6-6-6-7 6Z" fill="#fff6df"/><path d="M-17 56h34M-17 64h24" stroke="#9db2c6" stroke-width="4"/></g>
+</defs>
+<rect width="340" height="230" fill="url(#tw-bg)"/><ellipse cx="165" cy="100" rx="180" ry="110" fill="url(#tw-glow)"/>
+<g stroke="#0d2c4d" stroke-width="3" opacity=".65">
+<path d="M0 38h340M0 76h340M0 114h340M0 150h340"/>
+<path d="M42 0v38M126 0v38M210 0v38M294 0v38M84 38v38M168 38v38M252 38v38M42 76v38M126 76v38M210 76v38M294 76v38M84 114v36M252 114v36"/>
+</g>
+<g stroke="#08182c" stroke-width="3.5" stroke-linejoin="round">
+<path d="M70 0v14M170 0v14"/><path d="M48 30q22-22 44 0ZM148 30q22-22 44 0Z" fill="#e64533"/>
+<circle cx="70" cy="33" r="6" fill="#ffd97a"/><circle cx="170" cy="33" r="6" fill="#ffd97a"/>
+</g>
+<path d="M52 36h36l16 56H36ZM152 36h36l16 56h-68Z" fill="#ffd97a" opacity=".13"/>
+<g stroke="#08182c" stroke-width="4" stroke-linecap="round">
+<circle cx="303" cy="34" r="27" fill="#e64533"/><circle cx="303" cy="34" r="21" fill="#fff6df"/>
+<path d="M303 18v5M303 45v5M287 34h5M314 34h5" stroke-width="3.5"/>
+<path d="M303 34V21M303 34l12 7" stroke-width="4.5"/><circle cx="303" cy="34" r="4" fill="#e64533"/>
+<path d="M272 12l-7-6M334 12l7-6" stroke="#ffd23f" stroke-width="5"/>
+</g>
+<g stroke="#08182c" stroke-linejoin="round">
+<rect x="8" y="48" width="282" height="13" rx="6" fill="url(#tw-steel)" stroke-width="4"/><rect x="8" y="52" width="282" height="4" fill="#2c4257"/>
+<circle cx="16" cy="54" r="4" fill="#ffd23f" stroke-width="2.5"/><circle cx="282" cy="54" r="4" fill="#ffd23f" stroke-width="2.5"/>
+</g>
+<g stroke="#08182c" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(42 58) rotate(-3)"><use href="#tw-t"/><rect x="-26" width="52" height="13" fill="#e64533"/>
+<path d="M-11 22h22l-3 26H-8Z" fill="#ff7b3d"/><path d="M4 22l9-12" stroke="#15917f"/><circle cx="-10" cy="20" r="6" fill="#ffcf3f"/></g>
+<g transform="translate(100 58) rotate(2)"><use href="#tw-t"/><rect x="-26" width="52" height="13" fill="#12a5a0"/>
+<path d="M-12 21h24l-4 28H-8Z" fill="#16c2b5"/><path d="M-6 21q-4-13-12-13 2 12 12 13M2 21q2-14 12-15 0 13-12 15" fill="#2f9e4f"/></g>
+<g transform="translate(161 58) scale(1.12 1.14)"><use href="#tw-t"/><rect x="-26" width="52" height="13" fill="#d81b60"/><circle cx="18" cy="6" r="5" fill="#ffd23f"/>
+<path d="M-13 21h27l-4 30H-9Z" fill="#ef3e7b"/><path d="M-7 35l9-4 4 9-9 4ZM3 42l8-4 4 8-8 4Z" fill="#fff" stroke-width="2"/>
+<path d="M7 21L19 7" stroke="#3a86d6" stroke-width="5"/><circle cx="-12" cy="18" r="7" fill="#c9184a"/></g>
+<g transform="translate(222 58) rotate(-2)"><use href="#tw-t"/><rect x="-26" width="52" height="13" fill="#f4a51f"/>
+<path d="M-11 24h22l-3 26H-8Z" fill="#f4a51f"/><path d="M-14 26q-2-12 9-10 3-8 12-3 9-3 8 9 3 8-6 7H-8q-8 3-6-3Z" fill="#fff6df"/>
+<path d="M-4 34v12M5 34v12" stroke="#ffd97a"/></g>
+<g transform="translate(273 58) rotate(7) scale(.9 .88)"><use href="#tw-t"/><rect x="-26" width="52" height="13" fill="#7b4fd6"/>
+<path d="M-11 22h21l-3 24H-8Z" fill="#8e4fd6"/><circle cx="-9" cy="20" r="6" fill="#5b2a9e"/></g>
+</g>
+<g fill="none" stroke="#9be7ff" stroke-width="15" stroke-linecap="round">
+<path d="M18 176q52-26 78-54" opacity=".35"/><path d="M8 190q56-22 96-52" opacity=".22"/>
+<path d="M330 178q-38-20-54-54" opacity=".35"/><path d="M338 192q-38-16-50-52" opacity=".22"/>
+</g>
+<g stroke="#08182c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-4 196q46-18 80-50l22 14q-32 36-80 54H-4Z" fill="#fff3df"/>
+<path d="M344 194q-32-16-52-48l-24 10q18 38 54 58h22Z" fill="#fff3df"/>
+<rect x="58" y="154" width="26" height="13" rx="5" fill="#123a63" transform="rotate(-38 71 160)"/>
+<rect x="272" y="156" width="26" height="13" rx="5" fill="#123a63" transform="rotate(38 285 162)"/>
+<g transform="translate(104 138) rotate(-24)"><path d="M-15-30h30l-5 46H-10Z" fill="url(#tw-steel)"/><rect x="-10" y="-42" width="20" height="14" rx="4" fill="#7d94a9"/><path d="M-7-24l3 34" stroke="#fff" stroke-width="6"/></g>
+<circle cx="88" cy="152" r="12" fill="#f2b183"/><path d="M80 144q8-5 16 0M79 154q9-4 18 1" fill="none" stroke-width="3"/>
+<circle cx="276" cy="138" r="12" fill="#f2b183"/><path d="M268 128l-4-13M277 126v-14M286 129l6-12" stroke="#f2b183" stroke-width="7"/>
+</g>
+<path d="M72 108h.1M88 96h.1M128 104h.1M140 122h.1M64 128h.1" stroke="#d9f6ff" stroke-width="7" stroke-linecap="round"/>
+<g stroke="#08182c" stroke-width="4" stroke-linejoin="round">
+<rect x="-4" y="184" width="348" height="50" fill="url(#tw-steel)"/><rect x="-4" y="176" width="348" height="14" rx="5" fill="#c7d5e2"/>
+<path d="M0 183h340" stroke="#fff" stroke-width="3"/>
+<path d="M118 176h104l-8 44h-88Z" fill="#33536e"/><path d="M124 178h92l-4 16h-84Z" fill="url(#tw-ice)"/>
+<g fill="#fff" stroke-width="2.5"><path d="M132 172l13-6 7 12-13 7ZM154 166l14-5 6 13-14 6ZM178 170l13-7 8 12-13 7ZM198 166l13-4 5 12-13 6Z"/></g>
+<path d="M142 184l10-4 5 9-10 5ZM184 184l10-4 5 9-10 5Z" fill="#a9e4f7" stroke-width="2"/>
+<path d="M196 176q18-18 36-20" fill="none" stroke="#7d94a9" stroke-width="7"/><path d="M186 184q-2-18 16-20 12 4 6 20Z" fill="#c7d5e2"/>
+<g stroke-width="3">
+<path d="M26 180v-30q0-5 6-6v-14h4v14q6 1 7 6v30Z" fill="#12a5a0"/>
+<path d="M50 180v-34q0-5 6-6v-14h4v14q6 1 7 6v34Z" fill="#f4a51f"/>
+<rect x="20" y="172" width="56" height="10" rx="3" fill="#33536e"/>
+</g>
+<path d="M238 146h24l-4 34h-16Z" fill="url(#tw-steel)"/><ellipse cx="250" cy="146" rx="12" ry="4" fill="#7d94a9"/><path d="M245 152l2 22" stroke="#fff" stroke-width="5"/>
+<ellipse cx="306" cy="182" rx="28" ry="7" fill="#33536e"/><path d="M282 180q2-28 24-28t24 28Z" fill="#ffd23f"/>
+<path d="M292 178q1-18 10-22" fill="none" stroke="#fff3a8" stroke-width="6" stroke-linecap="round"/>
+<rect x="302" y="140" width="8" height="13" fill="#c98a12"/><circle cx="306" cy="138" r="8" fill="#e64533"/>
+</g>
+</svg>
+<rect x="620" width="150" height="400" fill="url(#banner-fade)"/>
+<rect x="64" y="58" width="46" height="6" rx="3" fill="#7de3ff"/>
+<text x="64" y="96" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="5" fill="#7de3ff">SENSICODE99 GAMES</text>
+<text x="64" y="200" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="72" font-weight="800" fill="#f4f6fb" letter-spacing="-1">The Well</text>
+<text x="64" y="322" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#9fb0c7">Just the ticket rail and the rush.</text>
+<text x="64" y="362" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="1.5" fill="#5f7089">FREE IN YOUR BROWSER · MOBILE READY · OPEN SOURCE</text>
+</svg>

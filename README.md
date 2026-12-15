@@ -1,3 +1,7 @@
+![The Well](assets/banner.svg)
+
+**▶ [Play free](https://games.sensicode99.com/the-well/)** · 📱 Mobile ready · [All SensiCode99 games](https://games.sensicode99.com)
+
 # The Well 🎟️
 
 **No guests. No chit-chat. Just the ticket rail and the rush.** Servers fire tickets — work one at a time, build every drink on it in order, and ring the bell. Faster tickets, bigger bonuses.
