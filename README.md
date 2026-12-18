@@ -1,4 +1,3 @@
-successfully downloaded text file (SHA: a3dae73b6c491ed04427eba19ac94990a38c6a77)
 ![The Well](assets/banner.svg)
 
 **▶ [Play free](https://games.sensicode99.com/the-well/)** · 📱 Mobile ready · [All SensiCode99 games](https://games.sensicode99.com)
