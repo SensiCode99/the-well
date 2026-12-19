@@ -10,8 +10,10 @@
 
 ## How to play
 
+- **New here? The game teaches you.** A how-to panel opens up front, and your first ticket is guided — the game walks you through it step by step.
 - The rail holds up to 3 tickets at once. Tap a ticket to work it.
-- Build every drink on the ticket by tapping its ingredients **in order** (7-drink menu).
+- Build every drink on the ticket by tapping its ingredients **in exact order** (7-drink menu). Each drink on the ticket shows its steps as ingredient icons — the next step pulses gold, and the bottle you need **glows gold** on the shelf.
+- Wrong bottle? That drink dumps and starts over.
 - Finish the ticket and the bell rings — speed pays.
 - **Three strikes and you're 86'D.**
 
