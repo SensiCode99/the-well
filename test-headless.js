@@ -148,6 +148,26 @@ function makeEnv(seed) {
   api2.startShift();
   check('returning player: no guided ticket', api2.state().tut === false);
 
+  // ---- spill: a wrong tap removes only the last-poured ingredient ----
+  const spillTicket = api2.addTicket();
+  check('spill setup: ticket added', !!spillTicket);
+  if (spillTicket) {
+    api2.selectTicket(spillTicket.id);
+    const sd = spillTicket.drinks[0];
+    const wrongKeyFor = idx => Object.keys(api2.ING).find(k => k !== sd.def.recipe[idx]);
+    api2.tapIngredient(sd.def.recipe[0]);
+    api2.tapIngredient(sd.def.recipe[1]);
+    check('spill setup: two ingredients built', sd.built.length === 2);
+    api2.tapIngredient(wrongKeyFor(2)); // wrong bottle on the third step
+    check('wrong tap removes exactly one ingredient', sd.built.length === 1);
+    check('wrong tap removes the last-poured ingredient', sd.built.length === 1 && sd.built[0] === sd.def.recipe[0]);
+    api2.tapIngredient(wrongKeyFor(1)); // spill the remaining pour
+    check('second wrong tap empties the build one step at a time', sd.built.length === 0);
+    let emptyErr = null;
+    try { api2.tapIngredient(wrongKeyFor(0)); } catch (e) { emptyErr = e; }
+    check('wrong tap on an empty build does not crash', !emptyErr && sd.built.length === 0);
+  }
+
   console.log(`\n${passed} passed, ${failed} failed`);
   process.exit(failed ? 1 : 0);
 })().catch(e => { console.error('HARNESS ERROR:', e); process.exit(1); });
