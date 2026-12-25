@@ -767,10 +767,11 @@
         AU.step();
       }
     } else {
-      d.built = [];
+      // a wrong tap spills only the last pour — the rest of the build stays intact
+      var spilled = d.built.length ? d.built.pop() : null;
       shakeT = 0.35;
       t.patience = Math.max(1, t.patience - 2);
-      addFloater(W / 2, 330, 'SPILLED! 💦', '#6ea8ff');
+      addFloater(W / 2, 330, spilled ? 'SPILLED! -' + ING[spilled][0] + ' 💦' : 'SPILLED! 💦', '#6ea8ff');
       AU.wrong();
     }
   }
@@ -1015,7 +1016,7 @@
       ['🍸', 'BUILD IN ORDER', 'Every drink is a recipe. Tap the shelf ingredients in the EXACT'],
       ['', '', 'order on the ticket. The bottle you need next glows gold — follow the glow.'],
       ['⌛', 'PATIENCE', 'The bar under each ticket drains. Empty bar, the ticket dies and comps on you.'],
-      ['💦', 'SPILLS', 'Wrong bottle? That drink dumps and starts over. Shake it off, keep moving.'],
+      ['💦', 'SPILLS', 'Wrong bottle? Only the last pour spills — the rest of the drink stays.'],
       ['🔔', 'ORDER UP', 'Finish every drink on the ticket and the bell rings. Fast tickets pay a bonus.'],
       ['💀', 'THREE STRIKES', 'Three dead tickets and you are 86\'d. Shift over.']
     ];
